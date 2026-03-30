@@ -1,0 +1,26 @@
+# Build artifacts
+.build/
+*.o
+*.d
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# App bundle (compilado — solo contiene binarios, sin recursos versionables)
+*.app/
+
+# Alfred Dev memory
+.claude/alfred-memory.db
+.claude/alfred-memory.db-shm
+.claude/alfred-memory.db-wal
